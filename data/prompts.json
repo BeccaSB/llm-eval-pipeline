@@ -1,0 +1,92 @@
+[
+    {
+        "id": 1,
+        "category": "bilingual",
+        "prompt": "A German software company sends you this bug report: 'Die Anwendung stürzt ab, wenn der Benutzer versucht, eine Datei mit Sonderzeichen im Namen hochzuladen. Der Fehler tritt nur auf Windows auf, nicht auf Linux.' Translate this into English and then write a formal bug report in English with a title, steps to reproduce, expected behavior, and actual behavior.",
+        "expected_keywords": ["crash", "special characters", "Windows", "Linux", "steps to reproduce", "expected", "actual"]
+    },
+    {
+        "id": 2,
+        "category": "llm_evaluation",
+        "prompt": "You are evaluating an LLM for use in a German-English translation quality assurance pipeline. Define 5 specific evaluation metrics you would use, explain why each metric matters, and describe how you would score them on a scale of 1-10. Consider both linguistic accuracy and technical terminology handling.",
+        "expected_keywords": ["metric", "accuracy", "score", "terminology", "linguistic", "evaluation", "fluency"]
+    },
+    {
+        "id": 3,
+        "category": "software_testing",
+        "prompt": "You are testing a multilingual form that accepts both German and English input. Write a complete test plan that covers: boundary testing for special characters (ä, ö, ü, ß), input validation, error message localization, and regression testing. Include at least 3 test cases for each area.",
+        "expected_keywords": ["boundary", "validation", "regression", "test case", "localization", "input", "error"]
+    },
+    {
+        "id": 4,
+        "category": "bilingual",
+        "prompt": "Here are two versions of the same software error message. Version A (English): 'An unexpected error occurred while processing your request. Please try again later.' Version B (German): 'Es ist ein unerwarteter Fehler aufgetreten. Bitte versuchen Sie es später erneut.' Evaluate both versions for clarity, user-friendliness, and technical accuracy. Which is better and why? Then write an improved version in both languages.",
+        "expected_keywords": ["clarity", "user", "error", "improved", "Fehler", "technical", "message"]
+    },
+    {
+        "id": 5,
+        "category": "llm_evaluation",
+        "prompt": "An LLM is being used to classify customer support tickets in both German and English. It achieves 95% accuracy on English tickets but only 72% accuracy on German tickets. What are 4 possible reasons for this performance gap, and what specific steps would you take to investigate and fix each one?",
+        "expected_keywords": ["accuracy", "training data", "bias", "German", "English", "performance", "investigate"]
+    },
+    {
+        "id": 6,
+        "category": "software_testing",
+        "prompt": "You are performing QA on an AI-powered translation API. The API translates technical IT documentation from English to German. Design a test strategy that includes: functional testing, performance testing, edge case testing for technical terminology, and a method to evaluate translation quality at scale. What tools would you use?",
+        "expected_keywords": ["functional", "performance", "edge case", "strategy", "quality", "terminology", "scale"]
+    },
+    {
+        "id": 7,
+        "category": "bilingual",
+        "prompt": "A German data engineering team has written the following technical specification: 'Das System muss in der Lage sein, täglich bis zu 10 Millionen Datensätze zu verarbeiten. Die Daten werden aus verschiedenen Quellen extrahiert, transformiert und in ein zentrales Data Warehouse geladen. Die maximale Latenzzeit beträgt 2 Stunden.' Translate this into English, identify the key technical requirements, and list any ambiguities that would need clarification before development begins.",
+        "expected_keywords": ["10 million", "records", "ETL", "data warehouse", "latency", "requirements", "ambiguities"]
+    },
+    {
+        "id": 8,
+        "category": "llm_evaluation",
+        "prompt": "You need to evaluate whether an LLM is suitable for automated software test case generation. Design an evaluation framework that tests: logical correctness of generated test cases, coverage of edge cases, consistency across multiple runs, and handling of ambiguous requirements. Provide a scoring rubric for each dimension.",
+        "expected_keywords": ["correctness", "coverage", "consistency", "rubric", "edge cases", "framework", "scoring"]
+    },
+    {
+        "id": 9,
+        "category": "software_testing",
+        "prompt": "You discover that a bilingual (German/English) web application handles dates differently depending on the language setting — DD.MM.YYYY in German mode and MM/DD/YYYY in English mode. A user can switch languages mid-session. Write a comprehensive test plan to ensure date handling is correct across all scenarios, including edge cases like leap years, end of month, and timezone differences.",
+        "expected_keywords": ["date", "format", "locale", "timezone", "leap year", "edge case", "session"]
+    },
+    {
+        "id": 10,
+        "category": "llm_evaluation",
+        "prompt": "Compare and contrast BLEU score and human evaluation as methods for assessing LLM output quality in a German-English translation pipeline. What are the specific limitations of BLEU when applied to German due to its compound word structure (Komposita)? Propose a hybrid evaluation approach that addresses these limitations.",
+        "expected_keywords": ["BLEU", "human evaluation", "compound", "Komposita", "limitations", "hybrid", "German"]
+    },
+    {
+        "id": 11,
+        "category": "bilingual",
+        "prompt": "You receive a QA report written in German: 'Kritischer Fehler: Die Datenbankverbindung wird nach 30 Minuten Inaktivität nicht automatisch wiederhergestellt. Dies führt zu Datenverlust bei langen Verarbeitungszeiten. Priorität: Hoch. Betroffene Module: ETL-Pipeline, Berichterstellung.' Translate this, assess the severity, and write a response to the development team prioritizing the fix with a recommended resolution approach.",
+        "expected_keywords": ["database", "connection", "timeout", "data loss", "ETL", "priority", "fix"]
+    },
+    {
+        "id": 12,
+        "category": "software_testing",
+        "prompt": "You are tasked with building an automated regression test suite for an LLM-powered feature that summarizes German legal documents into English. The summaries must be legally accurate and preserve technical terminology. What are the biggest challenges in automating QA for this use case, and how would you design a testing pipeline that catches both linguistic and legal accuracy errors?",
+        "expected_keywords": ["regression", "automated", "legal", "accuracy", "terminology", "pipeline", "linguistic"]
+    },
+    {
+        "id": 13,
+        "category": "llm_evaluation",
+        "prompt": "An LLM evaluation pipeline shows the following results: English factual accuracy 91%, German factual accuracy 84%, English reasoning 88%, German reasoning 71%, English code generation 94%, German code generation 89%. Analyze these results, identify the most concerning gaps, explain what they suggest about the model's training data, and recommend 3 specific improvements to the pipeline.",
+        "expected_keywords": ["accuracy", "reasoning", "gap", "training", "improvement", "analysis", "recommend"]
+    },
+    {
+        "id": 14,
+        "category": "bilingual",
+        "prompt": "You are reviewing a data annotation style guide that will be used by both German and English speaking annotators to label LLM training data. The guide currently exists only in English. What are the top 5 risks of having German-speaking annotators work from an English-only guide? How would you adapt the annotation process to ensure consistency across both language groups?",
+        "expected_keywords": ["annotation", "consistency", "risk", "language", "training data", "guide", "adapt"]
+    },
+    {
+        "id": 15,
+        "category": "software_testing",
+        "prompt": "A critical bug is found in production: an LLM-powered chatbot that serves both German and English users is occasionally switching languages mid-conversation, responding in German to English queries and vice versa. You have 48 hours to diagnose and fix the issue. Walk through your complete debugging process: how you would reproduce the issue, identify the root cause, test the fix, and verify the solution in production without taking the system offline.",
+        "expected_keywords": ["reproduce", "root cause", "debug", "language", "fix", "production", "verify"]
+    }
+]
